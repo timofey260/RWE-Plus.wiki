@@ -35,7 +35,7 @@ Generated using hotkeys to md converter
 * **P** - /PE - Prop Editor
 * **S** - /LS - Level Resizing
 * **Z** - /LP - Level Properties
-### GE
+### GE - Geometry Editor
 * **Escape** - /MN - Returns to menu
 * **L** - -swichlayers - Swiches layers up
 * **ctrl + L** - -swichlayers_back - Swiches layers down
@@ -73,39 +73,40 @@ Generated using hotkeys to md converter
 * **ctrl + Right** - mright - Move mirror right
 * **ctrl + Up** - mup - Move mirror up
 * **ctrl + Down** - mdown - Move mirror down
-### TE
-* **Escape** - /MN - 
-* **L** - -swichlayers - 
-* **ctrl + L** - -swichlayers_back - 
-* **Left** - left - 
-* **Right** - right - 
-* **Up** - up - 
-* **Down** - down - 
-* **D** - -rt - 
-* **A** - -lt - 
-* **W** - -ut - 
-* **S** - -dt - 
-* **Tab** - -cleartool - 
-* **Space** - -changetools - 
-* **E** - -sad - 
-* **Q** - -copytile - 
-### CE
-* **Escape** - /MN - 
-* **D** - -deletecamera - 
-* **Delete** - -deletecamera - 
-* **N** - -addcamera - 
-* **E** - -pickupcamera - 
-* **P** - -placecamera - 
-* **Space** - -placecamera - 
-* **I** - -addup - 
-* **K** - -adddown - 
-* **J** - -addleft - 
-* **L** - -addright - 
-* **Left** - left - 
-* **Right** - right - 
-* **Up** - up - 
-* **Down** - down - 
-### PE
+### TE - Tile Editor
+* **Escape** - /MN - Returns to menu
+* **L** - -swichlayers - Swiches layers up
+* **ctrl + L** - -swichlayers_back - Swiches layers down
+* **Left** - left - Move camera left
+* **Right** - right - Move camera right
+* **Up** - up - Move camera up
+* **Down** - down - Move camera down
+* **D** - -rt - Next category
+* **A** - -lt - Previous category
+* **W** - -ut - Previous tile
+* **S** - -dt - Next tile
+* **Tab** - -cleartool - Clearing tool. removes any tiles
+* **Space** - -changetools - Change between clearing tool and placing tool
+* **E** - -sad - Sets material as default(
+* **Q** - -copytile - Copies tile in cursor
+### CE - Camera Editor
+* **Escape** - /MN - Returns to menu
+* **D** - -deletecamera - Deletes the nearest placed camera
+* **Delete** - -deletecamera - Deletes the nearest placed camera
+* **N** - -addcamera - Adds camera at center of level
+* **E** - -pickupcamera - Pick up nearest camera
+* **P** - -placecamera - Place picked camera
+* **Space** - -placecamera - Place picked camera
+* **I** - -addup - Moves nearest edge of nearest camera out of original position
+* **K** - -adddown - Moves nearest edge of nearest camera to original position
+* **J** - -addleft - Rotates nearest edge of nearest camera counter-clockwise
+* **L** - -addright - Rotates nearest edge of nearest camera clockwise
+* **Left** - left - Move camera left
+* **Right** - right - Move camera right
+* **Up** - up - Move camera up
+* **Down** - down - Move camera down
+### PE - Prop Editor(in development)
+* **Escape** - /MN - Returns to menu
 * **W** - -browse_prev - 
 * **A** - -cat_prev_propupdate - 
 * **S** - -browse_next - 
@@ -145,34 +146,34 @@ Generated using hotkeys to md converter
 * **Right** - right - 
 * **Up** - up - 
 * **Down** - down - 
-### FE
-* **Escape** - /MN - 
-* **Space** - -addordeleteselectedeffect - 
-* **L** - -swichlayers - 
-* **ctrl + L** - -swichlayers_back - 
-* **ctrl + R** - -prevparam - 
-* **ctrl + F** - -nextparam - 
-* **R** - -bsup - 
-* **F** - -bsdown - 
-* **E** - -notinnewtab - 
-* **N** - -innewtab - 
-* **W** - -scrl_up - 
-* **S** - -scrl_down - 
-* **T** - str100 - 
-* **D** - -nextcat - 
-* **A** - -prevcat - 
-* **X** - -deleteeffect - 
-* **Delete** - -deleteeffect - 
+### FE - Effect Editor
+* **Escape** - /MN - Returns to menu
+* **Space** - -addordeleteselectedeffect - Adds or deletes selected effect. It depends on where we, in effects tab or in new-effects add tab.
+* **L** - -swichlayers - Swiches layers up
+* **ctrl + L** - -swichlayers_back - Swiches layers down
+* **ctrl + R** - -prevparam - Previous effect parameter
+* **ctrl + F** - -nextparam - Next effect parameter
+* **R** - -bsup - Increases brush size
+* **F** - -bsdown - Decreases brush size
+* **E** - -notinnewtab - Switches to effects tab
+* **N** - -innewtab - Switches to new effects tab
+* **W** - -scrl_up - Previous effect
+* **S** - -scrl_down - Next effect
+* **T** - str100 - increases brush fill to 100
+* **D** - -nextcat - Next category
+* **A** - -prevcat - Previous category
+* **X** - -deleteeffect - Delete selected effect
+* **Delete** - -deleteeffect - Delete selected effect
 ### EE
-* **Escape** - /MN - 
-* **Left** - left - 
-* **Right** - right - 
-* **Up** - up - 
-* **Down** - down - 
-* **D** - -deletewater - 
-* **Delete** - -deletewater - 
-* **W** - -addwater - 
-* **F** - -swichlayers - 
+* **Escape** - /MN - Returns to menu
+* **Left** - left - Move camera left
+* **Right** - right - Move camera right
+* **Up** - up - Move camera up
+* **Down** - down - Move camera down
+* **D** - -deletewater - Delets water from level
+* **Delete** - -deletewater - Delets water from level
+* **W** - -addwater - Adds water to level
+* **F** - -swichlayers - Switch water layer
 ### LE
 * **Escape** - -save - 
 * **Escape** - /MN - 
