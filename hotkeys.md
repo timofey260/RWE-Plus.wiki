@@ -201,21 +201,58 @@ Generated using hotkeys to md converter
 * **Down** - down - Move camera down
 * **Return** - -save - Saves shadow
 ### LS
-* **Escape** - /MN - 
-* **A** - -as_left - 
-* **W** - -as_top - 
-* **S** - -set_height - 
-* **D** - -set_width - 
-* **Q** - -mswich - 
-* **B** - -bftileschange - 
+* **Escape** - /MN - Returns to menu
+* **A** - -as_left - Add/sub cells from left of level
+* **W** - -as_top - Add/sub cells from top of level
+* **S** - -set_height - Sets level height
+* **D** - -set_width - Sets level width
+* **Q** - -mswich - Changes shadow cutting method
+* **B** - -bftileschange - Sets buffer tiles
 ### LP
-* **Escape** - /MN - 
-* **B** - -changeborder - 
-* **L** - -changelight - 
-* **W** - -changewd - 
+* **Escape** - /MN - Returns to menu
+* **B** - -changeborder - changes border, opened or walls
+* **L** - -changelight - changes sunlight
 
 
 
 ***
 
 # Hotkey editing
+
+You can add or edit Hotkeys.json file in "files" folder to replace.
+
+## @
+if you want to bind several commands to single key, add "@" sybmol to key
+
+Example:
+
+```json
+"K_SPACE": "stretch_flip",
+...
+"K_SPACE@": "rotate_speedup",
+...
+"K_SPACE@@": "cursor_propdepth_inverse",
+```
+
+"Space" key activates all of functions in menu
+
+***
+## +
+
+If you want to make key activates when ctrl is pressed too?
+
+use "+" symbol to make key use only in ctrl is pressed
+
+Example:
+
+```json
+"K_y": "-stretchy_up",
+"K_g": "-stretchx_down",
+"K_h": "-stretchy_down",
+"K_j": "-stretchx_up",
+
+"K_y+": "-flipy_norm",
+"K_g+": "-flipx_norm",
+"K_h+": "-flipy_rev",
+"K_j+": "-flipx_rev",
+```
