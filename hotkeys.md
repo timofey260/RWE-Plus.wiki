@@ -164,7 +164,7 @@ Generated using hotkeys to md converter
 * **A** - -prevcat - Previous category
 * **X** - -deleteeffect - Delete selected effect
 * **Delete** - -deleteeffect - Delete selected effect
-### EE
+### EE - Environment Editor
 * **Escape** - /MN - Returns to menu
 * **Left** - left - Move camera left
 * **Right** - right - Move camera right
@@ -175,31 +175,31 @@ Generated using hotkeys to md converter
 * **W** - -addwater - Adds water to level
 * **F** - -swichlayers - Switch water layer
 ### LE
-* **Escape** - -save - 
-* **Escape** - /MN - 
-* **ctrl + Q** - -lightmod - 
-* **ctrl + E** - -darkmod - 
-* **W** - -hp - 
-* **A** - -wm - 
-* **S** - -hm - 
-* **D** - -wp - 
-* **[8]** - -fp - 
-* **[5]** - -fm - 
-* **[2]** - -fm - 
-* **[4]** - -lp - 
-* **[6]** - -lm - 
-* **Q** - -rl - 
-* **E** - -rr - 
-* **R** - -changeup - 
-* **F** - -changedown - 
-* **Z** - -inverse - 
-* **Tab** - -inverse - 
-* **Space** - -inverse - 
-* **Left** - left - 
-* **Right** - right - 
-* **Up** - up - 
-* **Down** - down - 
-* **Return** - -save - 
+* **Escape** - -save - Saves shadow
+* **Escape** - /MN - Returns to menu
+* **ctrl + Q** - -lightmod - Makes pixels white
+* **ctrl + E** - -darkmod - Makew pixels black
+* **W** - -hp - Height +
+* **A** - -wm - Witdh -
+* **S** - -hm - Height -
+* **D** - -wp - Width +
+* **[8]** - -fp - Light flatness +
+* **[5]** - -fm - Light flatness -
+* **[2]** - -fm - Also Light flatness -
+* **[4]** - -lp - Light Angle +
+* **[6]** - -lm - Light Angle -
+* **Q** - -rl - Rotate image counter-clockwise
+* **E** - -rr - Rotate image counter-clockwise
+* **R** - -changeup - Change image up
+* **F** - -changedown - Change image dowm
+* **Z** - -inverse - Turns white image to black and vise versa
+* **Tab** - -inverse - Turns white image to black and vise versa
+* **Space** - -inverse - Turns white image to black and vise versa
+* **Left** - left - Move camera left
+* **Right** - right - Move camera right
+* **Up** - up - Move camera up
+* **Down** - down - Move camera down
+* **Return** - -save - Saves shadow
 ### LS
 * **Escape** - /MN - 
 * **A** - -as_left - 
