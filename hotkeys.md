@@ -174,7 +174,7 @@ Generated using hotkeys to md converter
 * **Delete** - -deletewater - Delets water from level
 * **W** - -addwater - Adds water to level
 * **F** - -swichlayers - Switch water layer
-### LE
+### LE - Light Editor
 * **Escape** - -save - Saves shadow
 * **Escape** - /MN - Returns to menu
 * **ctrl + Q** - -lightmod - Makes pixels white
@@ -200,7 +200,7 @@ Generated using hotkeys to md converter
 * **Up** - up - Move camera up
 * **Down** - down - Move camera down
 * **Return** - -save - Saves shadow
-### LS
+### LS - Level Resizing
 * **Escape** - /MN - Returns to menu
 * **A** - -as_left - Add/sub cells from left of level
 * **W** - -as_top - Add/sub cells from top of level
@@ -208,7 +208,7 @@ Generated using hotkeys to md converter
 * **D** - -set_width - Sets level width
 * **Q** - -mswich - Changes shadow cutting method
 * **B** - -bftileschange - Sets buffer tiles
-### LP
+### LP - Level Properties
 * **Escape** - /MN - Returns to menu
 * **B** - -changeborder - changes border, opened or walls
 * **L** - -changelight - changes sunlight
