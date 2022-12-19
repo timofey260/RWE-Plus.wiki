@@ -146,7 +146,7 @@ Generated using hotkeys to md converter
 * **Down** - down - Move camera down
 ### FE
 * **Escape** - /MN - Returns to menu
-* **Space** - -addordeleteselectedeffect - Adds or deletes selected effect. It depends on where we, in effects tab or in new-effects add tab.
+* **Space** - -addordeleteselectedeffect - Adds or deletes selected effect
 * **L** - -swichlayers - Swiches layers up
 * **ctrl + L** - -swichlayers_back - Swiches layers down
 * **ctrl + R** - -prevparam - Previous effect parameter
@@ -216,16 +216,16 @@ Generated using hotkeys to md converter
 * **L** - -changelight - changes sunlight
 ### HK
 * **Escape** - /MN - 
-* **G** - -GE - 
-* **T** - -TE - 
-* **C** - -CE - 
-* **L** - -LE - 
-* **E** - -EE - 
-* **F** - -FE - 
-* **P** - -PE - 
-* **S** - -LS - 
-* **Z** - -LP - 
-* **H** - -HK - 
+* **G** - -GE - Geometry Editor hotkeys
+* **T** - -TE - Tile Editor hotkeys
+* **C** - -CE - Camera Editor hotkeys
+* **L** - -LE - Light Editor hotkeys
+* **E** - -EE - Environment Editor hotkeys
+* **F** - -FE - Effect Editor hotkeys
+* **P** - -PE - Prop Editor hotkeys
+* **S** - -LS - Level Resizing hotkeys
+* **Z** - -LP - Level Properties hotkeys
+* **H** - -HK - Hotkeys hotkeys
 
 
 ***
