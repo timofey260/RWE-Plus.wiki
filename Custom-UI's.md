@@ -131,7 +131,7 @@ rw = w / 100 * dw
 rh = h / 100 * dh
 
 xpos = 2 / 100 * 1280 = 25.6 pixels out of window left
-ypos = 3 / 100 * 720 =  pixels out of window top
+ypos = 3 / 100 * 720 = 21.6 pixels out of window top
 rw = 5 / 100 * 1280 = 64 pixels width
 rh = 5 / 100 * 720 = 36 pixels height
 
