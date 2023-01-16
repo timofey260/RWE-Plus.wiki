@@ -1,12 +1,8 @@
-## RWE+ crashes on resizing
-
-It isn't. on 1.6 you can only input numbers in console.
-
 ## RWE+ don't renders pics and opens rendered levels folder
 
 Make sure you don't have spaces in RWE+ path
 
-I will try to fix it in 1.8
+this is drizzle problem, what can't be fixed
 
 ## Entrances not work
 
