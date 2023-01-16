@@ -158,7 +158,7 @@ Label have 3-4 parameters each
 3. Label color in RGB
 4. (not necessary) fontsize, 15 if not specified
 
-### silidebars
+### Silidebars
 
 Slidebars are available only in `LP` editor only
 
@@ -175,4 +175,71 @@ Every slidebar have only 5 parameters:
 Data value is position of value itself, so ["EX2", "tileSeed"] will replace 
 EX2/tileSeed parameter in saved level data to it's value
 
-that's all for now) wait for updates
+
+### D1 - display
+
+D1 are available in any editor with field
+
+D1 have 3 pataeters:
+- rect - rect in %(as I showed before with button)
+- color - main color
+- border - border color
+
+## Specal parameters
+
+Special parameters are different for each editor
+
+Any special parameter, what is not mentioned here, usless or cannot be changed
+
+### Tile Editor(TE)
+
+- `LEtiles` - shows official LE tiles, if false, shows 1.6 tiles
+- `catpos` - position and size of category button
+- `itempos` - position and size of item button. buttons will be added on bottom of this button
+
+### Light Editor(LE)
+
+- `images` - list of all light images
+
+### Level Sizing(LS)
+
+- `tm1` - Cut method name
+- `tt2` - Cut method tooltip
+
+- `tm2` - Stretch method name
+- `tm2` - Stretch method tooltip
+
+### Effect Editor(FE)
+
+- `catpos` - position and size of category button
+- `itempos` - position and size of item button. buttons will be added on bottom of this button
+- `itempos2` - position and size of effect buttons. buttons will be added on bottom of this button
+- `currentparamindex` - index of button, what is gonna be renamed after changing current effect parameter
+- `paramspos` - position of parameter buttons. buttons will be added on right of this button
+- `seedchange_size` - size of seedchange button
+- `additionspace` - parameter button indent from text
+
+### Camera Editor(CE)
+
+- `addspeed` - speed of adding width to camera quad
+- `rotatespeed` - speed of rotating camera quad
+
+### Level Properties(LP)
+
+- `nmd0` - Border passable name
+- `nmd1` - Border solid name
+
+- `nml0` - Sunlight off name
+- `nml1` - Sunlight on name
+
+### Prop Editor(PE)
+
+- `catpos` - position and size of category button
+- `itempos` - position and size of item button. buttons will be added on bottom of this button
+- `settingspos` - position and size of prop settings buttons. buttons will be added on bottom of this button
+- `elements_as_tiles_count` - `tiles as prop` categories max length
+- `elements_as_tiles_color` - `tiles as prop` categories color
+
+- `rotate_speed` - speed of rotating prop
+- `rotate_speedup` - speed of rotating prop while speedup button pressed
+- `stretch_speed` - speed of stretching prop
