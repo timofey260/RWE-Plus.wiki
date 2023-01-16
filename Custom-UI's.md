@@ -61,4 +61,29 @@ RWE+ have list of colors, which is RGB value
 
 list of colors:
 
+- `cursor` - Cursor color: [255, 0, 0],
+- `cursor2` - Mirror cursor + grid custom color: [50, 0, 255],
+- `mirror` - Mirror color: [100, 0, 0],
+
+- `bftiles` - Buffer tiles zone color: [255, 255, 255],
+- `border` - Border color: [0, 0, 0],
+- `canplace` - Can place tile color: [0, 255, 0],
+- `cannotplace` - cannot place tile color: [255, 0, 0],
+- `select` - Select cursor color: [255, 0, 0],
+
+- `layer1` - Tile first layer color: [255, 0, 0],
+- `layer2` - Tile second layer color: [0, 0, 255],
+- 
+- `mixcol_empty` - Effect empty color: [119, 7, 171, 200],
+- `mixcol_fill` - Effect filled color: [22, 166, 0, 200],
+- 
+- `camera_border` - Camera border color: [50, 50, 50],
+- `camera_held` - Held camera color: [255, 10, 5],
+- `camera_notheld` - Non-held camera color: [50, 250, 40],
+- 
+- `slidebar` - Rlidebar color: [150, 0, 0],
+- `rope` - Rope segment color: [255, 0, 0],
+- 
+- `grid` - Grid color: [160, 0, 0]
+
 that's all for now) wait for updates
