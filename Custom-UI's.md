@@ -20,6 +20,8 @@ If you do this right, then ui will be changed
 
 ![official ui](https://cdn.discordapp.com/attachments/788349108678688792/1064520605745037403/image.png)
 
+***
+
 # Making new UI
 
 To make a new ui, you need to start with template, copy any of UI and change it's name
@@ -57,7 +59,7 @@ color can't be negative
 
 ### Colors
 
-RWE+ have list of colors, which is RGB value
+RWE+ global section have list of colors, which is RGB value
 
 list of colors:
 
@@ -85,5 +87,92 @@ list of colors:
 - `rope` - Rope segment color: [255, 0, 0],
 
 - `grid` - Grid color: [160, 0, 0]
+
+## UI parts
+
+Every ui has it's own buttons, labels or even slidebars!
+
+here's how edit it
+
+### Button
+
+All buttons are written in `buttons` section in every editor
+
+Button have 6-7 parameters each
+
+![image](https://user-images.githubusercontent.com/69044246/212687187-c18ecc99-e6a0-4b6f-8fb0-1c6097feec0c.png)
+
+1. Button title
+2. Button position and size in %: [x, y, w, h]
+3. RGB button color
+4. On press function(or "non")
+5. On release function(or "non")
+6. Tooltip
+7. (not necessary) icon: [filename, [imagex, imagey]]
+
+Button renders itself on specific position(2) in %
+
+For example: button with [2, 3, 5, 5] position will be in % position of screen
+```
+x, y = 2, 3
+w, h = 5, 5
+
+xpos - button on screen x
+ypos - button on screen y
+rw - width of button on screen
+rw - height of button on screen
+
+dw - window width and by default is 1280
+dh - window height and by default is 720
+
+xpos = x / 100 * dw
+ypos = y / 100 * dh
+rw = w / 100 * dw
+rh = h / 100 * dh
+
+xpos = 2 / 100 * 1280 = 25.6 pixels out of window left
+ypos = 3 / 100 * 720 =  pixels out of window top
+rw = 5 / 100 * 1280 = 64 pixels width
+rh = 5 / 100 * 720 = 36 pixels height
+
+[xpos, ypos, rw, rh] - positon of button on screen
+```
+***
+
+Icon(7) is png image, what draws on button
+
+Icon resolution written in graphics.json and by default is [30, 30]
+
+Icon's imagex and imagey is position of icon on image: [3, 3] = [30 * 3, 30 * 3] = [90, 90] - position of icon on image
+
+### Label
+
+All labels are written in `labels` section in every editor
+
+Label have 3-4 parameters each
+
+![image](https://user-images.githubusercontent.com/69044246/212691146-a114af0c-252f-4a7e-82e0-3c7620ca2ea6.png)
+
+1. Label title
+2. Label position in %(as I showed in button)
+3. Label color in RGB
+4. (not necessary) fontsize, 15 if not specified
+
+### silidebars
+
+Slidebars are available only in `LP` editor only
+
+![image](https://user-images.githubusercontent.com/69044246/212691899-bd8a8602-95a7-4237-8210-8591bd2c8b4e.png)
+
+Every slidebar have only 5 parameters:
+
+1. Title
+2. Slidebar position
+3. Slidebar width in %
+4. Slidebar values: [min, max, step]
+5. data value: [category, value]
+
+Data value is position of value itself, so ["EX2", "tileSeed"] will replace 
+EX2/tileSeed parameter in saved level data to it's value
 
 that's all for now) wait for updates
