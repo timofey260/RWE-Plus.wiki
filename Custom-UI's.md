@@ -73,17 +73,17 @@ list of colors:
 
 - `layer1` - Tile first layer color: [255, 0, 0],
 - `layer2` - Tile second layer color: [0, 0, 255],
-- 
+
 - `mixcol_empty` - Effect empty color: [119, 7, 171, 200],
 - `mixcol_fill` - Effect filled color: [22, 166, 0, 200],
-- 
+
 - `camera_border` - Camera border color: [50, 50, 50],
 - `camera_held` - Held camera color: [255, 10, 5],
 - `camera_notheld` - Non-held camera color: [50, 250, 40],
-- 
+
 - `slidebar` - Rlidebar color: [150, 0, 0],
 - `rope` - Rope segment color: [255, 0, 0],
-- 
+
 - `grid` - Grid color: [160, 0, 0]
 
 that's all for now) wait for updates
