@@ -2,9 +2,6 @@
 Generated using hotkeys to md converter
 
 
-Generated using hotkeys to md converter
-
-
 ### global
 * **1** - /MN - menu
 * **2** - /GE - Geometry Editor
