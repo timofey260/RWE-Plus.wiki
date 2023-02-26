@@ -19,6 +19,8 @@ Generated using hotkeys to md converter
 * **ctrl + O** - open - Opens file
 * **ctrl + N** - new - Makes new file
 * **F11** - /fc - Fullscreen
+* **ctrl + Z** - undo - Undo
+* **ctrl + Y** - redo - Redo
 ### LD
 * **N** - new - New file
 * **ctrl + N** - new - New file
@@ -84,6 +86,9 @@ Generated using hotkeys to md converter
 * **D** - -clearlayer - Removes only cell, leaves added cells
 * **O** - -clearblock - Removes only added cells, like beams and paths
 * **P** - -whack_a_mole_hole - Adds Whack-a-Mole-Hole. it is portal between other Whack-a-Mole-Holes for lizards
+* **ctrl + C** - -copylayer - Copy tool
+* **ctrl + V** - -pastegeo - Paste clipboard pattern
+* **ctrl + R** - -replacestate - Not replaces air after pasting data.
 * **ctrl + Space** - -swichcameras - Toggles camera showing
 * **Space** - rotate - Rotate slopes and beams
 * **Left** - left - Move camera left
@@ -108,7 +113,10 @@ Generated using hotkeys to md converter
 * **Right** - right - Move camera right
 * **Up** - up - Move camera up
 * **Down** - down - Move camera down
-* **G** - force_geometry - forces geometry to tile
+* **G** - force_geometry - Forces geometry to tile
+* **F** - force_place - Places tile without checking it
+* **ctrl + C** - -copytool - Copy Tool
+* **ctrl + V** - -pastedata - Paste tiles
 * **ctrl + Q** - -changematshow - Shows list of categories
 * **ctrl + Space** - -swichcameras - Toggles camera showing
 * **D** - -rt - Next category
@@ -134,6 +142,8 @@ Generated using hotkeys to md converter
 * **E** - -pickupcamera - Pick up nearest camera
 * **P** - -placecamera - Place picked camera
 * **Space** - -placecamera - Place picked camera
+* **ctrl + C** - -copycamera - Copy held camera
+* **ctrl + V** - -pastedata - Paste camera
 * **I** - -addup - Moves nearest edge of nearest camera out of original position
 * **K** - -adddown - Moves nearest edge of nearest camera to original position
 * **J** - -addleft - Rotates nearest edge of nearest camera counter-clockwise
@@ -168,11 +178,8 @@ Generated using hotkeys to md converter
 * **G** - -stretchx_down - Streches width down
 * **H** - -stretchy_down - Streches height down
 * **J** - -stretchx_up - Streches width up
-* **ctrl + Y** - -flipy - Flips prop by y axis
-* **ctrl + G** - -flipx - Flips prop by x axis
 * **ctrl + H** - -flipy - Flips prop by y axis
 * **ctrl + J** - -flipx - Flips prop by x axis
-* **Space** - stretch_flip - If pressed, turns strech keys to flip keys
 * **V** - delete_mode - Deletes props
 * **B** - copy_mode - Copies props
 * **F** - propvariation_change - While pressed, press mouse buttons to change variation
@@ -204,6 +211,7 @@ Generated using hotkeys to md converter
 * **ctrl + F** - -nextparam - Next effect parameter
 * **R** - -bsup - Increases brush size
 * **F** - -bsdown - Decreases brush size
+* **ctrl + D** - -duplicate - Duplicates effect
 * **E** - -notinnewtab - Switches to effects tab
 * **N** - -innewtab - Switches to new effects tab
 * **W** - -scrl_up - Previous effect
@@ -211,6 +219,8 @@ Generated using hotkeys to md converter
 * **T** - str100 - increases brush fill to 100
 * **D** - -nextcat - Next category
 * **A** - -prevcat - Previous category
+* **ctrl + C** - -copytool - Copy tool
+* **ctrl + V** - -pastedata - Paste effect area
 * **ctrl + Space** - -swichcameras - Toggles camera showing
 * **X** - -deleteeffect - Delete selected effect
 * **Delete** - -deleteeffect - Delete selected effect
@@ -262,6 +272,8 @@ Generated using hotkeys to md converter
 * **Z** - -inverse - Turns white image to black and vise versa
 * **Tab** - -inverse - Turns white image to black and vise versa
 * **Space** - -inverse - Turns white image to black and vise versa
+* **ctrl + A** - -undoshadow - Undo shadow image
+* **ctrl + D** - -redoshadow - Redo shadow image
 * **Left** - left - Move camera left
 * **Right** - right - Move camera right
 * **Up** - up - Move camera up
@@ -292,6 +304,9 @@ Generated using hotkeys to md converter
 * **S** - -LS - Level Resizing hotkeys
 * **Z** - -LP - Level Properties hotkeys
 * **H** - -HK - Hotkeys hotkeys
+* **M** - -MN - Menu hotkeys
+* **R** - -globalkeys - Global keys
+
 
 
 ***
