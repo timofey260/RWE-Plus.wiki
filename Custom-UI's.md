@@ -56,6 +56,7 @@ color can't be negative
 - `doublerectoffsety` Second rectangle y offset from button, by default is 4
 - `primarylayeralpha` - Geometry editor main layer alpha, by default is 255
 - `secondarylayeralpha` - Geometry editor non main layer alpha, by default is 50
+- `snap_error` - Camera snap error(how much pixels required until snapping), by default is 50
 
 ### Colors
 
@@ -87,6 +88,10 @@ list of colors:
 - `rope` - Rope segment color: [255, 0, 0],
 
 - `grid` - Grid color: [160, 0, 0]
+
+- `tooltip` - Button tooltip text color: [255, 255, 255]
+- `buttontext` - Dark button text color(Text on bright buttons): [0, 0, 0]
+- `buttontextlight` - Light button text color(Text on dark buttons): [255, 255, 255]
 
 ## UI parts
 
