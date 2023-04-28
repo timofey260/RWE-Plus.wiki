@@ -185,7 +185,7 @@ EX2/tileSeed parameter in saved level data to it's value
 
 D1 are available in any editor with field
 
-D1 have 3 pataeters:
+D1 have 3 parameters:
 - rect - rect in %(as I showed before with button)
 - color - main color
 - border - border color
