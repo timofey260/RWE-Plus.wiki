@@ -7,7 +7,7 @@ Generated using hotkeys to md converter
 * **2** - /GE - Geometry Editor
 * **3** - /TE - Tile Editor
 * **4** - /CE - Camera Editor
-* **5** - /LE - Light Editor
+* **5** - /LE - Light Editora
 * **6** - /EE - Environment Editor
 * **7** - /FE - Effect Editor
 * **8** - /PE - Prop Editor
@@ -35,6 +35,7 @@ Generated using hotkeys to md converter
 * **L** - /-swichlayers - Switch layers on menu with fields
 * **ctrl + L** - /-swichlayers_back - Switch layers back
 * **ctrl + Space** - /-swichcameras - Toggles cameras
+* **F1** - /-togglelayervisible - Toggles geometry layer
 ### LD
 * **N** - new - New file
 * **ctrl + N** - new - New file
@@ -89,6 +90,8 @@ Generated using hotkeys to md converter
 * **ctrl + Right** - -mright - Move mirror right
 * **ctrl + Up** - -mup - Move mirror up
 * **ctrl + Down** - -mdown - Move mirror down
+* **[+]** - -brushp - Increase brush size
+* **[-]** - -brushm - decrease brush size
 ### TE
 * **G** - force_geometry - Forces geometry to tile
 * **F** - force_place - Places tile without checking geometry
@@ -225,6 +228,7 @@ Generated using hotkeys to md converter
 * **ctrl + L** - -swichlayers_back - Switch layers back
 * **Space** - -rotate - Rotate blocks
 * **ctrl + Q** - -findtile - Searches for tile
+
 
 
 ***
