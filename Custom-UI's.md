@@ -1,4 +1,4 @@
-# UI's
+# UI's(outdated)
 
 RWE+ by default have 3 different UI(classic, official and classic_noicons)
 
